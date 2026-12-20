@@ -1,0 +1,34 @@
+{
+  "version": "2026-12",
+  "iva": 0.16,
+  "tarifas": {
+    "1": {
+      "limite_dac_mensual": 250,
+      "tiene_verano": false,
+      "fuera_de_verano": [
+        { "nombre": "Basico", "limite_mensual": 75, "precio": 1.05 },
+        { "nombre": "Intermedio", "limite_mensual": 65, "precio": 1.28 },
+        { "nombre": "Excedente", "limite_mensual": null, "precio": 3.74 }
+      ]
+    },
+    "1C": {
+      "limite_dac_mensual": 850,
+      "tiene_verano": true,
+      "verano": [
+        { "nombre": "Basico", "limite_mensual": 150, "precio": 0.94 },
+        { "nombre": "Intermedio Bajo", "limite_mensual": 150, "precio": 1.12 },
+        { "nombre": "Intermedio Alto", "limite_mensual": 150, "precio": 1.44 },
+        { "nombre": "Excedente", "limite_mensual": null, "precio": 3.74 }
+      ],
+      "fuera_de_verano": [
+        { "nombre": "Basico", "limite_mensual": 75, "precio": 1.05 },
+        { "nombre": "Intermedio", "limite_mensual": 100, "precio": 1.28 },
+        { "nombre": "Excedente", "limite_mensual": null, "precio": 3.74 }
+      ]
+    }
+  },
+  "dac": {
+    "cargo_fijo_mensual": 145.00,
+    "precio_kwh_promedio": 6.15
+  }
+}
