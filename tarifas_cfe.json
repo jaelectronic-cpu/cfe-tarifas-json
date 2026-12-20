@@ -1,34 +1,298 @@
 {
   "version": "2026-12",
+  "referencia": "Diciembre de 2026, sin IVA",
   "iva": 0.16,
-  "tarifas": {
+  "tarifasDomesticas": {
     "1": {
-      "limite_dac_mensual": 250,
-      "tiene_verano": false,
-      "fuera_de_verano": [
-        { "nombre": "Basico", "limite_mensual": 75, "precio": 1.05 },
-        { "nombre": "Intermedio", "limite_mensual": 65, "precio": 1.28 },
-        { "nombre": "Excedente", "limite_mensual": null, "precio": 3.74 }
+      "id": "1",
+      "limiteDacMensual": 250,
+      "verano": [
+        {
+          "nombre": "Básico",
+          "limiteMensual": 75,
+          "precioKwh": 1.148
+        },
+        {
+          "nombre": "Intermedio",
+          "limiteMensual": 140,
+          "precioKwh": 1.393
+        },
+        {
+          "nombre": "Excedente",
+          "limiteMensual": null,
+          "precioKwh": 4.08
+        }
+      ],
+      "fueraVerano": [
+        {
+          "nombre": "Básico",
+          "limiteMensual": 75,
+          "precioKwh": 1.148
+        },
+        {
+          "nombre": "Intermedio",
+          "limiteMensual": 140,
+          "precioKwh": 1.393
+        },
+        {
+          "nombre": "Excedente",
+          "limiteMensual": null,
+          "precioKwh": 4.08
+        }
+      ]
+    },
+    "1A": {
+      "id": "1A",
+      "limiteDacMensual": 300,
+      "verano": [
+        {
+          "nombre": "Básico",
+          "limiteMensual": 100,
+          "precioKwh": 1.023
+        },
+        {
+          "nombre": "Intermedio",
+          "limiteMensual": 150,
+          "precioKwh": 1.183
+        },
+        {
+          "nombre": "Excedente",
+          "limiteMensual": null,
+          "precioKwh": 4.08
+        }
+      ],
+      "fueraVerano": [
+        {
+          "nombre": "Básico",
+          "limiteMensual": 75,
+          "precioKwh": 1.148
+        },
+        {
+          "nombre": "Intermedio",
+          "limiteMensual": 150,
+          "precioKwh": 1.393
+        },
+        {
+          "nombre": "Excedente",
+          "limiteMensual": null,
+          "precioKwh": 4.08
+        }
+      ]
+    },
+    "1B": {
+      "id": "1B",
+      "limiteDacMensual": 400,
+      "verano": [
+        {
+          "nombre": "Básico",
+          "limiteMensual": 125,
+          "precioKwh": 1.023
+        },
+        {
+          "nombre": "Intermedio",
+          "limiteMensual": 225,
+          "precioKwh": 1.183
+        },
+        {
+          "nombre": "Excedente",
+          "limiteMensual": null,
+          "precioKwh": 4.08
+        }
+      ],
+      "fueraVerano": [
+        {
+          "nombre": "Básico",
+          "limiteMensual": 75,
+          "precioKwh": 1.148
+        },
+        {
+          "nombre": "Intermedio",
+          "limiteMensual": 175,
+          "precioKwh": 1.393
+        },
+        {
+          "nombre": "Excedente",
+          "limiteMensual": null,
+          "precioKwh": 4.08
+        }
       ]
     },
     "1C": {
-      "limite_dac_mensual": 850,
-      "tiene_verano": true,
+      "id": "1C",
+      "limiteDacMensual": 850,
       "verano": [
-        { "nombre": "Basico", "limite_mensual": 150, "precio": 0.94 },
-        { "nombre": "Intermedio Bajo", "limite_mensual": 150, "precio": 1.12 },
-        { "nombre": "Intermedio Alto", "limite_mensual": 150, "precio": 1.44 },
-        { "nombre": "Excedente", "limite_mensual": null, "precio": 3.74 }
+        {
+          "nombre": "Básico",
+          "limiteMensual": 150,
+          "precioKwh": 1.023
+        },
+        {
+          "nombre": "Intermedio bajo",
+          "limiteMensual": 300,
+          "precioKwh": 1.183
+        },
+        {
+          "nombre": "Intermedio alto",
+          "limiteMensual": 450,
+          "precioKwh": 1.52
+        },
+        {
+          "nombre": "Excedente",
+          "limiteMensual": null,
+          "precioKwh": 4.08
+        }
       ],
-      "fuera_de_verano": [
-        { "nombre": "Basico", "limite_mensual": 75, "precio": 1.05 },
-        { "nombre": "Intermedio", "limite_mensual": 100, "precio": 1.28 },
-        { "nombre": "Excedente", "limite_mensual": null, "precio": 3.74 }
+      "fueraVerano": [
+        {
+          "nombre": "Básico",
+          "limiteMensual": 75,
+          "precioKwh": 1.148
+        },
+        {
+          "nombre": "Intermedio",
+          "limiteMensual": 175,
+          "precioKwh": 1.393
+        },
+        {
+          "nombre": "Excedente",
+          "limiteMensual": null,
+          "precioKwh": 4.08
+        }
+      ]
+    },
+    "1D": {
+      "id": "1D",
+      "limiteDacMensual": 1000,
+      "verano": [
+        {
+          "nombre": "Básico",
+          "limiteMensual": 175,
+          "precioKwh": 1.023
+        },
+        {
+          "nombre": "Intermedio bajo",
+          "limiteMensual": 400,
+          "precioKwh": 1.183
+        },
+        {
+          "nombre": "Intermedio alto",
+          "limiteMensual": 600,
+          "precioKwh": 1.52
+        },
+        {
+          "nombre": "Excedente",
+          "limiteMensual": null,
+          "precioKwh": 4.08
+        }
+      ],
+      "fueraVerano": [
+        {
+          "nombre": "Básico",
+          "limiteMensual": 75,
+          "precioKwh": 1.148
+        },
+        {
+          "nombre": "Intermedio",
+          "limiteMensual": 200,
+          "precioKwh": 1.393
+        },
+        {
+          "nombre": "Excedente",
+          "limiteMensual": null,
+          "precioKwh": 4.08
+        }
+      ]
+    },
+    "1E": {
+      "id": "1E",
+      "limiteDacMensual": 2000,
+      "verano": [
+        {
+          "nombre": "Básico",
+          "limiteMensual": 300,
+          "precioKwh": 0.854
+        },
+        {
+          "nombre": "Intermedio bajo",
+          "limiteMensual": 750,
+          "precioKwh": 1.061
+        },
+        {
+          "nombre": "Intermedio alto",
+          "limiteMensual": 900,
+          "precioKwh": 1.368
+        },
+        {
+          "nombre": "Excedente",
+          "limiteMensual": null,
+          "precioKwh": 4.08
+        }
+      ],
+      "fueraVerano": [
+        {
+          "nombre": "Básico",
+          "limiteMensual": 75,
+          "precioKwh": 1.148
+        },
+        {
+          "nombre": "Intermedio",
+          "limiteMensual": 200,
+          "precioKwh": 1.393
+        },
+        {
+          "nombre": "Excedente",
+          "limiteMensual": null,
+          "precioKwh": 4.08
+        }
+      ]
+    },
+    "1F": {
+      "id": "1F",
+      "limiteDacMensual": 2500,
+      "verano": [
+        {
+          "nombre": "Básico",
+          "limiteMensual": 300,
+          "precioKwh": 0.854
+        },
+        {
+          "nombre": "Intermedio bajo",
+          "limiteMensual": 1200,
+          "precioKwh": 1.061
+        },
+        {
+          "nombre": "Intermedio alto",
+          "limiteMensual": 2500,
+          "precioKwh": 2.566
+        },
+        {
+          "nombre": "Excedente",
+          "limiteMensual": null,
+          "precioKwh": 4.08
+        }
+      ],
+      "fueraVerano": [
+        {
+          "nombre": "Básico",
+          "limiteMensual": 75,
+          "precioKwh": 1.148
+        },
+        {
+          "nombre": "Intermedio",
+          "limiteMensual": 200,
+          "precioKwh": 1.393
+        },
+        {
+          "nombre": "Excedente",
+          "limiteMensual": null,
+          "precioKwh": 4.08
+        }
       ]
     }
   },
-  "dac": {
-    "cargo_fijo_mensual": 145.00,
-    "precio_kwh_promedio": 6.15
+  "tarifaDac": {
+    "id": "DAC",
+    "cargoFijoMensual": 146.01,
+    "precioPromedioKwh": 6.54
   }
 }
